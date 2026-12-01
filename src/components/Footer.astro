@@ -3,10 +3,8 @@ const currentPath = Astro.url.pathname;
 ---
 
 <footer class="-mt-0.5 border-t-2 border-border">
-  <div
-    class="container grid grid-flow-row gap-x-[calc(var(--container-padding-x)*2)] gap-y-8 py-(--container-padding-y) xl:grid-cols-2">
-    <nav
-      class="flex flex-wrap gap-x-[calc(var(--container-padding-x)*2)] gap-y-8">
+  <div class="container grid grid-flow-row gap-x-[calc(var(--container-padding-x)*2)] gap-y-8 py-(--container-padding-y) xl:grid-cols-2">
+    <nav class="flex flex-wrap gap-x-[calc(var(--container-padding-x)*2)] gap-y-8">
       <!-- Organization -->
       <div>
         <h1 class="mb-3 font-exteded text-lg leading-[1.10] tracking-tight">
@@ -15,12 +13,14 @@ const currentPath = Astro.url.pathname;
         <nav class="inline-flex flex-col gap-4 tracking-tighter">
           <a
             class="font-mono text-base leading-none text-muted underline-offset-4 hover:text-body hover:underline focus:text-body"
-            href="/about">About Us</a
-          >
+            href="/about">
+            About Us
+          </a>
           <a
             class="font-mono text-base leading-none text-muted underline-offset-4 hover:text-body hover:underline focus:text-body"
-            href="/contact">Contact</a
-          >
+            href="/contact">
+            Contact
+          </a>
         </nav>
       </div>
 
@@ -32,12 +32,14 @@ const currentPath = Astro.url.pathname;
         <nav class="inline-flex flex-col gap-4 tracking-tighter">
           <a
             class="font-mono text-base leading-none text-muted underline-offset-4 hover:text-body hover:underline focus:text-body"
-            href="/donate">Make a Donation</a
-          >
+            href="/donate">
+            Make a Donation
+          </a>
           <a
             class="font-mono text-base leading-none text-muted underline-offset-4 hover:text-body hover:underline focus:text-body"
-            href="https://patreon.com/poststroke">Become a Patron</a
-          >
+            href="https://patreon.com/poststroke">
+            Become a Patron
+          </a>
         </nav>
       </div>
     </nav>
@@ -55,8 +57,7 @@ const currentPath = Astro.url.pathname;
           Get actionable tips sent to your inbox every Monday, so you can
           continue your recovery journey at home.
         </p>
-        <div
-          class="flex items-stretch rounded-lg border-2 border-border bg-page-light p-1 has-[input:focus]:border-primary-dark">
+        <div class="flex items-stretch rounded-lg border-2 border-border bg-page-light p-1 has-[input:focus]:border-primary-dark">
           <input
             class="flex-1 rounded-md border-transparent! px-1 py-1.5 placeholder:text-sm focus:ring-transparent focus:outline-hidden sm:px-2 sm:placeholder:text-base"
             name="email_address"
@@ -78,12 +79,12 @@ const currentPath = Astro.url.pathname;
   </div>
 
   <!-- Legal -->
-  <div
-    class="flex flex-wrap items-center justify-center gap-3 border-t-2 border-border bg-page-offset px-(--container-padding-x) py-4 text-center font-mono text-xs tracking-tighter text-muted max-md:leading-snug md:justify-end md:gap-x-6 md:text-sm lg:min-h-(--nav-item-height)">
+  <div class="flex flex-wrap items-center justify-center gap-3 border-t-2 border-border bg-page-offset px-(--container-padding-x) py-4 text-center font-mono text-xs tracking-tighter text-muted max-md:leading-snug md:justify-end md:gap-x-6 md:text-sm lg:min-h-(--nav-item-height)">
     <a
       class="underline-offset-4 hover:text-body hover:underline focus:text-body"
-      href="/disclaimer">Disclaimer</a
-    >
+      href="/disclaimer">
+      Disclaimer
+    </a>
     <span class="hidden h-5 w-0.5 bg-border md:block"></span>
     <p class="text-balance">
       Post Stroke is a 501 (c)(3) Nonprofit EIN 87-4718417

@@ -5,8 +5,7 @@ import HeadingGroup from "../components/HeadingGroup.astro";
 
 <Layout title="Page Not Found">
   <main class="relative flex-1 overflow-hidden">
-    <div
-      class="relative z-10 container flex flex-col items-center gap-4 py-(--container-padding-y) md:gap-7">
+    <div class="relative z-10 container flex flex-col items-center gap-4 py-(--container-padding-y) md:gap-7">
       <HeadingGroup
         class="items-center text-center"
         heading="Page Not Found…"
@@ -25,20 +24,19 @@ import HeadingGroup from "../components/HeadingGroup.astro";
 
       <p class="max-w-162.5 text-center text-lg text-balance">
         Sorry, the page you’re looking for is missing or does not exist. Please
+        <!-- prettier-ignore -->
         <a
           class="text-marine-400 underline underline-offset-4 hover:text-marine-800"
-          href="/contact">let us know</a
-        > if there is a broken link or if something isn’t working right.
+          href="/contact">let us know</a> if there is a broken link or if
+        something isn’t working right.
       </p>
 
-      <a class="btn btn-primary" href="/">Return Home</a>
+      <a class="btn btn-primary" href="/">
+        Return Home
+      </a>
     </div>
     <!-- Circles -->
-    <div
-      class="absolute bottom-[-500px] left-[-250px] z-0 size-[700px] rounded-full border-2 border-border/50 max-md:hidden">
-    </div>
-    <div
-      class="absolute bottom-[-400px] left-[-500px] z-0 size-[700px] rounded-full border-2 border-border/50 max-md:hidden">
-    </div>
+    <div class="absolute bottom-[-500px] left-[-250px] z-0 size-[700px] rounded-full border-2 border-border/50 max-md:hidden"></div>
+    <div class="absolute bottom-[-400px] left-[-500px] z-0 size-[700px] rounded-full border-2 border-border/50 max-md:hidden"></div>
   </main>
 </Layout>
