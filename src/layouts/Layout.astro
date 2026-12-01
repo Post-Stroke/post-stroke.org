@@ -1,12 +1,15 @@
 ---
 interface Props {
   title: string;
-  // Override the link preview shown when the page is shared (og:title/description)
+  // Override the link preview shown when the page is shared (og:title/description/image)
   shareTitle?: string;
   shareDescription?: string;
+  shareImage?: string;
+  shareImageAlt?: string;
 }
 
-const { title, shareTitle, shareDescription } = Astro.props;
+const { title, shareTitle, shareDescription, shareImage, shareImageAlt } =
+  Astro.props;
 import { SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMG } from "../config";
 import { pagePath } from "../utils";
 import { SEO } from "astro-seo";
@@ -26,12 +29,6 @@ import "../styles/base.css";
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
     <meta name="generator" content={Astro.generator} />
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/lite-youtube-embed/0.3.2/lite-yt-embed.js"
-      integrity="sha512-jz/Yb/zgeKwLIPpS2y9ZaI6KBFQxKyOIhJQtv3MgQAhG0XvEkFskgXIkEeYYqmOIyeQLgTjyMR2BrBeaCUXCTA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-      defer></script>
 
     <SEO
       charset="UTF-8"
@@ -44,12 +41,13 @@ import "../styles/base.css";
         basic: {
           title: shareTitle ?? `${SITE_DESCRIPTION}` + " - Post Stroke",
           type: "website",
-          image: new URL(SITE_OG_IMG, Astro.site).href,
+          image: new URL(shareImage ?? SITE_OG_IMG, Astro.site).href,
           url: pageUrl,
         },
         optional: {
           description: shareDescription ?? `${SITE_DESCRIPTION}`,
         },
+        image: shareImageAlt ? { alt: shareImageAlt } : undefined,
       }}
     />
   </head>

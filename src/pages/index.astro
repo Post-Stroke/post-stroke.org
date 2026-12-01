@@ -4,12 +4,15 @@ import Hero from "../components/Hero.astro";
 import HeadingGroup from "../components/HeadingGroup.astro";
 import DonationEmbed from "../components/DonationEmbed.astro";
 import MiniDonationBar from "../components/MiniDonationBar.astro";
+import YouTubeVideo from "../components/YouTubeVideo.astro";
 ---
 
 <Layout
   title="Give Hope This Season"
   shareTitle="Give Hope This Season - Post Stroke"
-  shareDescription="No survivor should be sent home too soon or told their progress is over. With your support, we can keep giving survivors around the world free, evidence-based education and real hope for recovery.">
+  shareDescription="No survivor should be sent home too soon or told their progress is over. With your support, we can keep giving survivors around the world free, evidence-based education and real hope for recovery."
+  shareImage="/assets/images/hope-for-recovery-video.jpg"
+  shareImageAlt="Elyse Newland beside the words Hope for Recovery After Stroke">
   <main class="flex-1">
     <Hero class="bg-plum-400">
       <span class="float-left -ml-2 rotate-180 text-center text-[99%] leading-[1.10] tracking-[-0.06em] text-primary-dark [writing-mode:vertical-lr] md:-ml-4">
@@ -120,6 +123,27 @@ import MiniDonationBar from "../components/MiniDonationBar.astro";
           <span>OTD, OTR/L, CSRS</span>
         </p>
       </div>
+    </section>
+
+    <!-- Video -->
+    <section class="relative overflow-hidden border-t-2 border-border bg-page-offset">
+      <div class="relative z-10 container flex flex-col items-center gap-7 py-(--container-padding-y) md:gap-10">
+        <HeadingGroup
+          class="max-w-200 items-center text-center"
+          heading="No Stroke Survivor Should Be Left Without Help or Hope For Recovery"
+        />
+
+        <YouTubeVideo
+          class="w-full max-w-250 overflow-hidden rounded-lg md:rounded-xl"
+          videoid="S0rA7IZvMM4"
+          title="No Stroke Survivor Should Be Left Without Help or Hope For Recovery"
+          poster="/assets/images/hope-for-recovery-video.jpg"
+        />
+      </div>
+
+      <!-- Circles -->
+      <div class="absolute bottom-[-500px] left-[-250px] z-0 size-[700px] rounded-full border-2 border-border/50 max-lg:hidden"></div>
+      <div class="absolute bottom-[-400px] left-[-500px] z-0 size-[700px] rounded-full border-2 border-border/50 max-lg:hidden"></div>
     </section>
 
     <!-- <section
