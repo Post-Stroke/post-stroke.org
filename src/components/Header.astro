@@ -4,8 +4,9 @@ import Icon from "../components/Icon.astro";
 import { SITE_TITLE } from "../config";
 import navLinks from "../data/nav-links.json";
 import socialLinks from "../data/social-links.json";
+import { pagePath } from "../utils";
 
-const currentPath = Astro.url.pathname;
+const currentPath = pagePath(Astro.url);
 ---
 
 <a

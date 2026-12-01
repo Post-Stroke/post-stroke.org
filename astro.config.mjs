@@ -24,6 +24,10 @@ export default defineConfig({
   // transition-colors element from the default blue link color.
   build: {
     inlineStylesheets: "always",
+    // Emit about.html rather than about/index.html. Netlify serves a
+    // directory page at /about/ and redirects /about there, so every
+    // slashless link (trailingSlash: "never") cost an extra round trip.
+    format: "file",
   },
 
   // Astro 7 defaults to "jsx", which drops line-break whitespace next to tags

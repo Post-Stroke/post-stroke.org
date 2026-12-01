@@ -8,7 +8,10 @@ interface Props {
 
 const { title, shareTitle, shareDescription } = Astro.props;
 import { SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMG } from "../config";
+import { pagePath } from "../utils";
 import { SEO } from "astro-seo";
+
+const pageUrl = new URL(pagePath(Astro.url), Astro.site).href;
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/base.css";
@@ -36,11 +39,13 @@ import "../styles/base.css";
       titleTemplate="Post Stroke – %s"
       titleDefault="Post Stroke - `${SITE_DESCRIPTION}`"
       description={SITE_DESCRIPTION}
+      canonical={pageUrl}
       openGraph={{
         basic: {
           title: shareTitle ?? `${SITE_DESCRIPTION}` + " - Post Stroke",
           type: "website",
           image: new URL(SITE_OG_IMG, Astro.site).href,
+          url: pageUrl,
         },
         optional: {
           description: shareDescription ?? `${SITE_DESCRIPTION}`,
