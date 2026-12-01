@@ -1,9 +1,12 @@
 ---
 interface Props {
   title: string;
+  // Override the link preview shown when the page is shared (og:title/description)
+  shareTitle?: string;
+  shareDescription?: string;
 }
 
-const { title } = Astro.props;
+const { title, shareTitle, shareDescription } = Astro.props;
 import { SITE_TITLE, SITE_DESCRIPTION, SITE_OG_IMG } from "../config";
 import { SEO } from "astro-seo";
 import Header from "../components/Header.astro";
@@ -35,12 +38,12 @@ import "../styles/base.css";
       description={SITE_DESCRIPTION}
       openGraph={{
         basic: {
-          title: `${SITE_DESCRIPTION}` + " - Post Stroke",
+          title: shareTitle ?? `${SITE_DESCRIPTION}` + " - Post Stroke",
           type: "website",
           image: new URL(SITE_OG_IMG, Astro.site).href,
         },
         optional: {
-          description: `${SITE_DESCRIPTION}`,
+          description: shareDescription ?? `${SITE_DESCRIPTION}`,
         },
       }}
     />
