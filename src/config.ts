@@ -11,7 +11,7 @@ export const patrion_url = "https://www.patreon.com/poststroke";
 
 // Fundraiser
 const fundraiser_goal = 7500;
-const fundraiser_raised = 1359;
+const fundraiser_raised = 1600;
 
 export const formated_fundraiser_goal = fundraiser_goal.toLocaleString("en-US");
 
